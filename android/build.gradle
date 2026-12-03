@@ -1,12 +1,12 @@
 buildscript {
-    ext.kotlin_version = '2.1.0'
+    ext.kotlin_version = '2.4.20'
     repositories {
         google()
         mavenCentral()
         maven { url 'https://jitpack.io' }
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:8.1.0'
+        classpath 'com.android.tools.build:gradle:9.3.1'
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
     }
 }
@@ -35,11 +35,11 @@ subprojects {
 
 android {
     namespace "com.prongbang.flutter_kiosk_mode"
-    compileSdkVersion 33
+    compileSdk = 34
 
     defaultConfig {
-        minSdkVersion 23
-        targetSdkVersion 33
+        minSdk = 23
+        targetSdk = 34
     }
 
     sourceSets {

@@ -6,12 +6,12 @@ plugins {
 
 android {
     namespace "com.example.flutter_kiosk_mode_example"
-    compileSdkVersion 33
+    compileSdk = 34
 
     defaultConfig {
         applicationId "com.example.flutter_kiosk_mode_example"
-        minSdkVersion 23
-        targetSdkVersion 33
+        minSdk = flutter.minSdkVersion
+        targetSdk = 34
         versionCode 1
         versionName "1.0"
     }
