@@ -65,12 +65,7 @@ android {
     }
 }
 
-//def flutterRoot = "${rootDir}/../../flutter_kiosk_mode/.fvm/flutter_sdk"
-//def flutterJar = file("$flutterRoot/bin/cache/artifacts/engine/android-arm64/flutter.jar")
-
 dependencies {
     implementation 'androidx.annotation:annotation:1.2.0'
     implementation "androidx.core:core-ktx:1.7.0"
-//    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version"
-//    compileOnly files(flutterJar)
 }
